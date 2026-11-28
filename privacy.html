@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love to Play · Privacy</title>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0d1f;--card:#1a1730;--line:#2c2850;--text:#ece9f7;--muted:#a59fc4;--accent:#ff4fa3;--accent2:#39d98a}
+@media (prefers-color-scheme: light){:root{--bg:#f6f4fb;--card:#ffffff;--line:#e3dff0;--text:#1c1930;--muted:#5e5878;--accent:#d6247a;--accent2:#14945a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:28px 16px 64px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header a.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none}
+header img{width:44px;height:44px;border-radius:11px}
+.brand b{font-family:'Press Start 2P',monospace;font-size:13px;letter-spacing:.5px;font-weight:400}
+nav{margin-left:auto;display:flex;gap:6px}
+nav a{color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:999px;font-size:14px}
+nav a.on,nav a:hover{color:var(--text);background:var(--card)}
+.langs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 10px}
+.langs button{font:inherit;font-size:13px;color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer}
+.langs button.on{color:var(--text);border-color:var(--accent)}
+main{overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 26px 18px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px}
+.meta{color:var(--muted);font-size:14px;margin-top:0}
+ul{padding-left:20px}li{margin:8px 0}
+a{color:var(--accent)}
+.hero{text-align:center;padding:40px 0 10px}
+.hero img{width:120px;height:120px;border-radius:28px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.hero h1{font-family:'Press Start 2P',monospace;font-weight:400;font-size:22px;margin:26px 0 12px;letter-spacing:1px}
+.hero p{color:var(--muted);margin:0 0 26px}
+.links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);padding:10px 20px;border-radius:999px}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:28px}
+[data-l]:not(.on){display:none}
+html,body{overflow-x:hidden}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="index.html"><img src="icon.png" alt=""><b>LOVE TO PLAY</b></a><nav><a href="privacy.html" class="on"><span data-l="it">Privacy</span><span data-l="en">Privacy</span><span data-l="es">Privacidad</span><span data-l="fr">Confidentialité</span><span data-l="de">Datenschutz</span></a><a href="support.html" class=""><span data-l="it">Assistenza</span><span data-l="en">Support</span><span data-l="es">Soporte</span><span data-l="fr">Assistance</span><span data-l="de">Support</span></a></nav></header>
+<div class="langs"><button value="it">Italiano</button><button value="en">English</button><button value="es">Español</button><button value="fr">Français</button><button value="de">Deutsch</button></div>
+<main><div data-l="it"><h1>Informativa sulla privacy di Love to Play</h1><p class="meta">Titolare: CIX Studio. Ultimo aggiornamento: 28 novembre 2026.</p>
+<p>Love to Play non richiede un account e non raccoglie il tuo nome, la tua email o altri dati personali sui nostri server.</p>
+<ul><li><strong>Sul tuo dispositivo</strong> restano partite salvate, record e impostazioni. Cancellando l'app spariscono.</li><li><strong>Video a premio</strong>: sono facoltativi e li fornisce Google AdMob. Google può trattare l'identificativo pubblicitario (solo se lo consenti), l'indirizzo IP e dati tecnici del dispositivo per mostrare e misurare gli annunci. Puoi cambiare la scelta in qualsiasi momento da PRIVACY nell'app. Informativa di Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li><strong>Partite su più telefoni via internet</strong>: il codice della stanza, i nomi scritti al tavolo e le mosse passano attraverso un server (Supabase) solo per la durata della partita e non vengono conservati.</li><li><strong>Partite via Bluetooth</strong>: i dati passano solo tra i telefoni vicini.</li><li>L'app non è rivolta in modo specifico ai minori di 13 anni.</li></ul>
+<p>Per qualsiasi domanda o per esercitare i tuoi diritti (GDPR): <a href="mailto:cixistudio@gmail.com">cixistudio@gmail.com</a>.</p></div>
+<div data-l="en"><h1>Love to Play privacy policy</h1><p class="meta">Controller: CIX Studio. Last updated: 28 November 2026.</p>
+<p>Love to Play needs no account and does not collect your name, email or other personal data on our servers.</p>
+<ul><li><strong>On your device</strong> stay saved matches, records and settings. Deleting the app removes them.</li><li><strong>Rewarded videos</strong> are optional and served by Google AdMob. Google may process the advertising identifier (only if you allow it), the IP address and technical device data to show and measure ads. You can change your choice at any time from PRIVACY in the app. Google's policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li><strong>Matches on several phones over the internet</strong>: the room code, the names typed at the table and the moves pass through a server (Supabase) only while the match lasts and are not kept.</li><li><strong>Bluetooth matches</strong>: data only passes between the nearby phones.</li><li>The app is not directed specifically at children under 13.</li></ul>
+<p>For any question or to exercise your rights (GDPR): <a href="mailto:cixistudio@gmail.com">cixistudio@gmail.com</a>.</p></div>
+<div data-l="es"><h1>Política de privacidad de Love to Play</h1><p class="meta">Responsable: CIX Studio. Última actualización: 28 de noviembre de 2026.</p>
+<p>Love to Play no necesita cuenta y no recoge tu nombre, tu correo ni otros datos personales en nuestros servidores.</p>
+<ul><li><strong>En tu dispositivo</strong> se quedan las partidas guardadas, los récords y los ajustes. Al borrar la app desaparecen.</li><li><strong>Vídeos con premio</strong>: son opcionales y los ofrece Google AdMob. Google puede tratar el identificador publicitario (solo si lo permites), la dirección IP y datos técnicos del dispositivo para mostrar y medir los anuncios. Puedes cambiar tu elección en cualquier momento desde PRIVACY en la app. Política de Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li><strong>Partidas en varios móviles por internet</strong>: el código de la sala, los nombres escritos en la mesa y las jugadas pasan por un servidor (Supabase) solo mientras dura la partida y no se guardan.</li><li><strong>Partidas por Bluetooth</strong>: los datos solo pasan entre los móviles cercanos.</li><li>La app no está dirigida específicamente a menores de 13 años.</li></ul>
+<p>Para cualquier pregunta o para ejercer tus derechos (RGPD): <a href="mailto:cixistudio@gmail.com">cixistudio@gmail.com</a>.</p></div>
+<div data-l="fr"><h1>Politique de confidentialité de Love to Play</h1><p class="meta">Responsable : CIX Studio. Dernière mise à jour : 28 novembre 2026.</p>
+<p>Love to Play ne demande aucun compte et ne collecte ni ton nom, ni ton e-mail, ni d'autres données personnelles sur nos serveurs.</p>
+<ul><li><strong>Sur ton appareil</strong> restent les parties sauvegardées, les records et les réglages. Supprimer l'app les efface.</li><li><strong>Vidéos récompensées</strong> : facultatives, fournies par Google AdMob. Google peut traiter l'identifiant publicitaire (seulement si tu l'autorises), l'adresse IP et des données techniques de l'appareil pour afficher et mesurer les annonces. Tu peux changer ton choix à tout moment depuis PRIVACY dans l'app. Politique de Google : <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li><strong>Parties sur plusieurs téléphones par internet</strong> : le code de la salle, les noms saisis à la table et les coups passent par un serveur (Supabase) uniquement pendant la partie et ne sont pas conservés.</li><li><strong>Parties en Bluetooth</strong> : les données passent uniquement entre les téléphones proches.</li><li>L'app ne s'adresse pas spécifiquement aux enfants de moins de 13 ans.</li></ul>
+<p>Pour toute question ou pour exercer tes droits (RGPD) : <a href="mailto:cixistudio@gmail.com">cixistudio@gmail.com</a>.</p></div>
+<div data-l="de"><h1>Datenschutzerklärung von Love to Play</h1><p class="meta">Verantwortlich: CIX Studio. Zuletzt aktualisiert: 28. November 2026.</p>
+<p>Love to Play braucht kein Konto und speichert weder deinen Namen noch deine E-Mail-Adresse noch andere personenbezogene Daten auf unseren Servern.</p>
+<ul><li><strong>Auf deinem Gerät</strong> bleiben gespeicherte Partien, Rekorde und Einstellungen. Löschst du die App, sind sie weg.</li><li><strong>Belohnungsvideos</strong> sind freiwillig und kommen von Google AdMob. Google kann die Werbe-ID (nur mit deiner Erlaubnis), die IP-Adresse und technische Gerätedaten verarbeiten, um Anzeigen zu zeigen und zu messen. Du kannst deine Wahl jederzeit unter PRIVACY in der App ändern. Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li><li><strong>Partien auf mehreren Handys über das Internet</strong>: Raumcode, die am Tisch eingegebenen Namen und die Züge laufen nur während der Partie über einen Server (Supabase) und werden nicht gespeichert.</li><li><strong>Partien über Bluetooth</strong>: Die Daten gehen nur zwischen den Handys in der Nähe hin und her.</li><li>Die App richtet sich nicht speziell an Kinder unter 13 Jahren.</li></ul>
+<p>Bei Fragen oder um deine Rechte auszuüben (DSGVO): <a href="mailto:cixistudio@gmail.com">cixistudio@gmail.com</a>.</p></div></main>
+<footer>© 2026 CIX Studio · <a href="mailto:cixistudio@gmail.com">cixistudio@gmail.com</a></footer>
+</div>
+
+<script>
+(function(){
+  var L=['it', 'en', 'es', 'fr', 'de'], saved=null;
+  try{saved=localStorage.getItem('lang')}catch(e){}
+  var nav=(navigator.languages||[navigator.language||'en']).map(function(x){return x.slice(0,2)});
+  var pick=saved&&L.indexOf(saved)>=0?saved:(nav.filter(function(x){return L.indexOf(x)>=0})[0]||'en');
+  var q=new URLSearchParams(location.search).get('lang'); if(q&&L.indexOf(q)>=0)pick=q;
+  function show(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-l]').forEach(function(e){e.classList.toggle('on',e.getAttribute('data-l')===l)});
+    document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.value===l)});
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){show(b.value)}});
+  show(pick);
+})();
+</script>
+
+</body>
+</html>
