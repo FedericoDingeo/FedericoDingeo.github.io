@@ -12,11 +12,11 @@ SITO = os.path.dirname(QUI)
 EMAIL = "federico.dingeo@gmail.com"
 LINGUE = ["it", "en", "es", "fr", "de"]
 DATA = {
-    "it": "28 novembre 2026",
-    "en": "28 November 2026",
-    "es": "28 de noviembre de 2026",
-    "fr": "28 novembre 2026",
-    "de": "28. November 2026",
+    "it": "11 dicembre 2026",
+    "en": "11 December 2026",
+    "es": "11 de diciembre de 2026",
+    "fr": "11 décembre 2026",
+    "de": "11. Dezember 2026",
 }
 NOMI = {"it": "Italiano", "en": "English", "es": "Español", "fr": "Français", "de": "Deutsch"}
 UI = {
