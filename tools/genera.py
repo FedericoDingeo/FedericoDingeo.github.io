@@ -9,7 +9,7 @@ import re
 
 QUI = os.path.dirname(os.path.abspath(__file__))
 SITO = os.path.dirname(QUI)
-EMAIL = "federico.dingeo@gmail.com"
+EMAIL = "cixistudio@gmail.com"
 LINGUE = ["it", "en", "es", "fr", "de"]
 DATA = {
     "it": "11 dicembre 2026",
@@ -166,7 +166,7 @@ def pagina(nome, titolo, contenuti, on):
 <header><a class="brand" href="index.html"><img src="icon.png" alt=""><b>LOVE TO PLAY</b></a><nav>{navs}</nav></header>
 <div class="langs">{langs}</div>
 {inner}
-<footer>© 2026 Federico Dingeo · <a href="mailto:{EMAIL}">{EMAIL}</a></footer>
+<footer>© 2026 Federico Dingeo · CIXI Studio · <a href="mailto:{EMAIL}">{EMAIL}</a></footer>
 </div>
 {JS % LINGUE}
 </body>
