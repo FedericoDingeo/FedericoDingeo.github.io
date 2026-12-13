@@ -5,7 +5,7 @@
 ### it
 
 **Informativa sulla privacy di Love to Play**
-Titolare: Federico Dingeo (CIX Studio). Ultimo aggiornamento: [data di pubblicazione].
+Titolare: Federico Dingeo. Ultimo aggiornamento: [data di pubblicazione].
 
 Love to Play non richiede un account e non raccoglie il tuo nome, la tua
 email o altri dati personali sui nostri server.
@@ -55,7 +55,7 @@ personali. Per qualsiasi domanda o per esercitare i tuoi diritti (GDPR):
 ### en
 
 **Love to Play privacy policy**
-Controller: Federico Dingeo (CIX Studio). Last updated: [publication date].
+Controller: Federico Dingeo. Last updated: [publication date].
 
 Love to Play needs no account and does not collect your name, email or
 other personal data on our servers.
@@ -102,7 +102,7 @@ For any question or to exercise your rights (GDPR): [support email].
 ### es
 
 **Política de privacidad de Love to Play**
-Responsable: Federico Dingeo (CIX Studio). Última actualización: [fecha de publicación].
+Responsable: Federico Dingeo. Última actualización: [fecha de publicación].
 
 Love to Play no necesita cuenta y no recoge tu nombre, tu correo ni otros
 datos personales en nuestros servidores.
@@ -154,7 +154,7 @@ de datos. Para cualquier pregunta o para ejercer tus derechos (RGPD):
 ### fr
 
 **Politique de confidentialité de Love to Play**
-Responsable : Federico Dingeo (CIX Studio). Dernière mise à jour : [date de publication].
+Responsable : Federico Dingeo. Dernière mise à jour : [date de publication].
 
 Love to Play ne demande pas de compte et ne collecte ni ton nom, ni ton
 e-mail, ni d'autres données personnelles sur nos serveurs.
@@ -208,7 +208,7 @@ d'assistance].
 ### de
 
 **Datenschutzerklärung von Love to Play**
-Verantwortlich: Federico Dingeo (CIX Studio). Zuletzt aktualisiert: [Veröffentlichungsdatum].
+Verantwortlich: Federico Dingeo. Zuletzt aktualisiert: [Veröffentlichungsdatum].
 
 Love to Play braucht kein Konto und speichert weder deinen Namen noch
 deine E-Mail-Adresse noch andere personenbezogene Daten auf unseren

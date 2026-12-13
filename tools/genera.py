@@ -166,7 +166,7 @@ def pagina(nome, titolo, contenuti, on):
 <header><a class="brand" href="index.html"><img src="icon.png" alt=""><b>LOVE TO PLAY</b></a><nav>{navs}</nav></header>
 <div class="langs">{langs}</div>
 {inner}
-<footer>© 2026 Federico Dingeo · CIX Studio · <a href="mailto:{EMAIL}">{EMAIL}</a></footer>
+<footer>© 2026 Federico Dingeo · <a href="mailto:{EMAIL}">{EMAIL}</a></footer>
 </div>
 {JS % LINGUE}
 </body>
