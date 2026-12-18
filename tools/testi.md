@@ -33,6 +33,17 @@ email o altri dati personali sui nostri server.
   contenuti delle partite. Li usiamo solo per trovare e correggere gli
   errori (legittimo interesse); Google li conserva per 90 giorni.
   https://firebase.google.com/support/privacy
+- **Statistiche d'uso (Google Analytics for Firebase)**: per capire quali
+  giochi piacciono e migliorarli, l'app invia a Google quali giochi apri e
+  per quanto tempo, la lingua scelta, modello e sistema del telefono,
+  versione dell'app, il paese approssimativo (dall'indirizzo IP) e un
+  codice casuale legato all'installazione. Non contengono il tuo nome né i
+  contenuti delle partite e non servono per la pubblicità. Nell'UE, nel
+  SEE, nel Regno Unito e in Svizzera partono solo se dai il consenso nello
+  stesso modulo di Google dei video (puoi toglierlo quando vuoi da
+  Impostazioni → PRIVACY); altrove per il nostro legittimo interesse a
+  migliorare l'app. Google conserva i dati dettagliati per 2 mesi.
+  https://firebase.google.com/support/privacy
 - **Partite su più telefoni via internet**: il codice della stanza, i nomi
   scritti al tavolo e le mosse passano attraverso un server (Supabase) solo
   per la durata della partita e non vengono conservati. Il fornitore può
@@ -81,6 +92,17 @@ other personal data on our servers.
   installation. They contain neither your name nor the content of your
   matches. We use them only to find and fix errors (legitimate interest);
   Google keeps them for 90 days. https://firebase.google.com/support/privacy
+- **Usage statistics (Google Analytics for Firebase)**: to understand
+  which games people enjoy and improve them, the app sends Google which
+  games you open and for how long, the chosen language, phone model and
+  system, app version, the approximate country (from the IP address) and
+  a random code tied to the installation. They do not include your name
+  or the contents of your games and are not used for advertising. In the
+  EU, EEA, UK and Switzerland they are sent only if you consent in the
+  same Google form used for the videos (you can withdraw it at any time
+  from Settings → PRIVACY); elsewhere on the basis of our legitimate
+  interest in improving the app. Google keeps the detailed data for 2
+  months. https://firebase.google.com/support/privacy
 - **Matches on several phones over the internet**: the room code, the
   names typed at the table and the moves pass through a server (Supabase)
   only while the match lasts and are not kept. The provider may keep
@@ -131,6 +153,17 @@ datos personales en nuestros servidores.
   nombre ni el contenido de las partidas. Los usamos solo para encontrar y
   corregir errores (interés legítimo); Google los conserva 90 días.
   https://firebase.google.com/support/privacy
+- **Estadísticas de uso (Google Analytics for Firebase)**: para saber
+  qué juegos gustan más y mejorarlos, la app envía a Google qué juegos
+  abres y durante cuánto tiempo, el idioma elegido, modelo y sistema del
+  teléfono, versión de la app, el país aproximado (a partir de la
+  dirección IP) y un código aleatorio ligado a la instalación. No incluyen
+  tu nombre ni el contenido de las partidas y no se usan para publicidad.
+  En la UE, el EEE, el Reino Unido y Suiza solo se envían si das tu
+  consentimiento en el mismo formulario de Google de los vídeos (puedes
+  retirarlo cuando quieras desde Ajustes → PRIVACIDAD); en el resto, por
+  nuestro interés legítimo en mejorar la app. Google conserva los datos
+  detallados 2 meses. https://firebase.google.com/support/privacy
 - **Partidas en varios teléfonos por internet**: el código de la sala, los
   nombres escritos en la mesa y las jugadas pasan por un servidor
   (Supabase) solo mientras dura la partida y no se guardan. El proveedor
@@ -184,6 +217,19 @@ e-mail, ni d'autres données personnelles sur nos serveurs.
   ni ton nom ni le contenu des parties. Nous les utilisons seulement pour
   trouver et corriger les erreurs (intérêt légitime) ; Google les
   conserve 90 jours. https://firebase.google.com/support/privacy
+- **Statistiques d'utilisation (Google Analytics for Firebase)** : pour
+  savoir quels jeux plaisent et les améliorer, l'app envoie à Google les
+  jeux que tu ouvres et pendant combien de temps, la langue choisie, le
+  modèle et le système du téléphone, la version de l'app, le pays
+  approximatif (d'après l'adresse IP) et un code aléatoire lié à
+  l'installation. Elles ne contiennent ni ton nom ni le contenu des
+  parties et ne servent pas à la publicité. Dans l'UE, l'EEE, au
+  Royaume-Uni et en Suisse, elles ne sont envoyées que si tu donnes ton
+  consentement dans le même formulaire de Google que pour les vidéos (tu
+  peux le retirer à tout moment depuis Réglages → CONFIDENTIALITÉ) ;
+  ailleurs, sur la base de notre intérêt légitime à améliorer l'app.
+  Google conserve les données détaillées 2 mois.
+  https://firebase.google.com/support/privacy
 - **Parties sur plusieurs téléphones par internet** : le code du salon,
   les noms écrits à la table et les coups passent par un serveur
   (Supabase) seulement pendant la partie et ne sont pas conservés. Le
@@ -238,6 +284,19 @@ Servern.
   zufälligen Code der Installation. Sie enthalten weder deinen Namen noch
   den Inhalt der Partien. Wir nutzen sie nur, um Fehler zu finden und zu
   beheben (berechtigtes Interesse); Google bewahrt sie 90 Tage auf.
+  https://firebase.google.com/support/privacy
+- **Nutzungsstatistiken (Google Analytics for Firebase)**: Um zu
+  verstehen, welche Spiele gefallen, und sie zu verbessern, sendet die App
+  an Google, welche Spiele du öffnest und wie lange, die gewählte Sprache,
+  Modell und System des Telefons, die App-Version, das ungefähre Land
+  (aus der IP-Adresse) und einen zufälligen, an die Installation
+  gebundenen Code. Sie enthalten weder deinen Namen noch die Inhalte der
+  Partien und dienen nicht der Werbung. In der EU, im EWR, im Vereinigten
+  Königreich und in der Schweiz werden sie nur gesendet, wenn du im
+  selben Google-Formular wie für die Videos einwilligst (jederzeit
+  widerrufbar unter Einstellungen → DATENSCHUTZ); anderswo auf Grundlage
+  unseres berechtigten Interesses, die App zu verbessern. Google bewahrt
+  die detaillierten Daten 2 Monate auf.
   https://firebase.google.com/support/privacy
 - **Partien auf mehreren Handys über das Internet**: Raumcode, die am
   Tisch eingegebenen Namen und die Züge laufen nur während der Partie über

@@ -12,11 +12,11 @@ SITO = os.path.dirname(QUI)
 EMAIL = "cixistudio@gmail.com"
 LINGUE = ["it", "en", "es", "fr", "de"]
 DATA = {
-    "it": "11 dicembre 2026",
-    "en": "11 December 2026",
-    "es": "11 de diciembre de 2026",
-    "fr": "11 décembre 2026",
-    "de": "11. Dezember 2026",
+    "it": "18 dicembre 2026",
+    "en": "18 December 2026",
+    "es": "18 de diciembre de 2026",
+    "fr": "18 décembre 2026",
+    "de": "18. Dezember 2026",
 }
 NOMI = {"it": "Italiano", "en": "English", "es": "Español", "fr": "Français", "de": "Deutsch"}
 UI = {
